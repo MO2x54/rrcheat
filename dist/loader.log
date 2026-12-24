@@ -1,0 +1,7 @@
+[15:26:47] === RobRunPrivate loader ===
+=== ghost mapper (private) ===
+[+] Payload PING OK (id=0x52520001)
+[15:26:47] [+] host already live (ping ok)
+[15:26:47] [*] starting dmon.exe ...
+[15:26:49] [+] dmon.exe started (pid=11620)
+[15:26:49] [+] done: host live, client running
